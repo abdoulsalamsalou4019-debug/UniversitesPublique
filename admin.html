@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Administration — UniversitesPubliquesBJ</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div class="nav"><a class="brand" href="index.html">Universites<span>PubliquesBJ</span></a><nav><a href="index.html">Voir le site</a></nav></div></header>
+<section class="page-hero"><h1>Tableau de bord</h1><p>Ajoutez les universités, facultés, filières et images.</p></section>
+<section><div class="wrap admin">
+<form id="admin-form" class="admin-form">
+<h2>Ajouter un contenu</h2>
+<label>Type de contenu</label><select id="type"><option>Université</option><option>Faculté / Institut</option><option>Filière / Majeure</option></select>
+<label>Nom</label><input id="nom" required placeholder="Exemple : Faculté de Droit">
+<label>Description</label><textarea id="description" rows="4" placeholder="Présentation, missions ou débouchés"></textarea>
+<label>Image depuis votre appareil</label><input id="image" type="file" accept="image/*">
+<label>Ou URL de l’image</label><input id="image-url" placeholder="https://…">
+<button class="primary" type="submit">Ajouter</button>
+</form>
+<div><h2>Contenus ajoutés</h2><ul id="admin-list"></ul></div>
+</div></section>
+<footer>Administration de démonstration — les données sont enregistrées localement.</footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
